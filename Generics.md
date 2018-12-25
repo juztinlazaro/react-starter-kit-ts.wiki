@@ -1,3 +1,4 @@
+```
 // SIMPLE GENERIC
 function echo(data: any) {
   return data;
@@ -48,3 +49,5 @@ const simpleMath = new SimpleMath<string, number>();
 simpleMath.baseValue = '10';
 simpleMath.multiplyValue = 20;
 console.log(simpleMath.calculate());
+
+```
